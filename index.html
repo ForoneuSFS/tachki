@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>«Тачки» — сайт-визитка</title>
+  <meta name="description" content="Милый сайт о мультфильме «Тачки»: герои, сюжет, факты и галерея." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="images/hero.jpg" as="image" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav">
+        <a class="logo" href="#">Тачки</a>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="#about">О мультфильме</a></li>
+          <li><a href="#characters">Герои</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#facts">Факты</a></li>
+          <li><a href="#trailer">Трейлер</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-badges">
+          <span class="pill">Pixar Vibes</span>
+          <span class="pill pill-accent">Vroom-Vroom!</span>
+        </div>
+        <h1 class="hero-title">«Тачки» — скорость, дружба и большой путь</h1>
+        <p class="hero-sub">Сайт-визитка в мультяшном стиле: любимые персонажи, краткий сюжет, интересные факты и яркие кадры.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#characters">Познакомиться с героями</a>
+          <a class="btn btn-ghost" href="#about">Узнать о сюжете</a>
+        </div>
+
+        <!-- декоративные облака -->
+        <svg class="cloud cloud-1" viewBox="0 0 120 60" aria-hidden="true">
+          <path d="M10 40c0-10 8-18 18-18 3-8 11-14 20-14 13 0 24 11 24 24h10c9 0 16 7 16 16s-7 16-16 16H26C17 64 10 57 10 48z"></path>
+        </svg>
+        <svg class="cloud cloud-2" viewBox="0 0 120 60" aria-hidden="true">
+          <path d="M10 40c0-10 8-18 18-18 3-8 11-14 20-14 13 0 24 11 24 24h10c9 0 16 7 16 16s-7 16-16 16H26C17 64 10 57 10 48z"></path>
+        </svg>
+        <!-- клетчатый бордюр финиша -->
+        <div class="finish"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card about">
+      <h2>О мультфильме</h2>
+      <p><strong>«Тачки» (Cars, 2006)</strong> — семейный анимационный фильм студии Pixar о гоночном авто по имени Молния Маккуин, который по дороге на важные соревнования случайно оказывается в тихом городке Радиатор-Спрингс. Тут он знакомится с новыми друзьями, учится дружбе, уважению и понимает, что победа — это не только скорость.</p>
+      <ul class="info-grid">
+        <li><span>Студия</span><b>Pixar Animation Studios</b></li>
+        <li><span>Жанр</span><b>Приключения, комедия, семейный</b></li>
+        <li><span>Темы</span><b>Дружба, мечта, путь героя</b></li>
+        <li><span>Подходит</span><b>Для детей и взрослых</b></li>
+      </ul>
+    </section>
+
+    <section id="characters" class="card">
+      <h2>Герои</h2>
+      <div class="chars">
+        <article class="char">
+          <img src="https://avatars.mds.yandex.net/i?id=80027d92cd366d333493737be3ec998d_l-10918661-images-thumbs&n=13" alt="Молния Маккуин" />
+          <h3>Молния Маккуин</h3>
+          <p>Амбициозный новичок гоночной серии. Быстрый, яркий и немного самоуверенный — пока дружба не меняет его взгляд на мир.</p>
+          <span class="tag">#95</span>
+        </article>
+        <article class="char">
+          <img src="https://avatars.mds.yandex.net/i?id=04f39fcb5e4a957308f4afa68aa2ead1_l-5242958-images-thumbs&n=13" alt="Мэтр" />
+          <h3>Мэтр</h3>
+          <p>Добрячок-эвакуатор с большим сердцем и отличным чувством юмора. Лучший друг Маккуина в Радиатор-Спрингс.</p>
+          <span class="tag">Tow-Buddy</span>
+        </article>
+        <article class="char">
+          <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b16ca7fe-c2c5-4348-8869-6cf9382bb7b6/dghfvd1-caf32430-351c-4a75-b0e3-598565478ea7.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2IxNmNhN2ZlLWMyYzUtNDM0OC04ODY5LTZjZjkzODJiYjdiNlwvZGdoZnZkMS1jYWYzMjQzMC0zNTFjLTRhNzUtYjBlMy01OTg1NjU0NzhlYTcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._Bgo3jFs3VEChKfkela_xdHjk1dYuL1PSHIJZjRaOAE" alt="Салли" />
+          <h3>Салли</h3>
+          <p>Порше 911 и владелица мотеля. Умная, заботливая и вдохновляющая — помогает Маккуину увидеть ценность дороги.</p>
+          <span class="tag">Radiator Springs</span>
+        </article>
+        <article class="char">
+          <img src="https://wallpapers.com/images/hd/disney-cars-character-doc-hudson-png-30kgbrttpgcun0e7.png" alt="Док Хадсон" />
+          <h3>Док Хадсон</h3>
+          <p>Суровый наставник с тайным гоночным прошлым. Учит героя, что настоящая сила — в характере.</p>
+          <span class="tag">Hudson Hornet</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="card">
+      <h2>Галерея</h2>
+      <div class="gallery">
+        <button class="gallery-btn" data-dir="prev" aria-label="Назад">‹</button>
+        <div class="gallery-track" id="track">
+          <img src="https://avatars.mds.yandex.net/i?id=956c52b33163c4da3680b6716489143a_l-4599827-images-thumbs&n=13" alt="Кадр 1" />
+          <img src="https://avatars.mds.yandex.net/i?id=bcfaf74be49cdee8a7d10291d4f81468_l-5237646-images-thumbs&n=13" alt="Кадр 2" />
+          <img src="https://avatars.mds.yandex.net/i?id=32d9f28c8b34c4e3a128b2f8942e7996698cd782-5232391-images-thumbs&n=13" alt="Кадр 3" />
+          <img src="https://i.pinimg.com/736x/6c/9c/7e/6c9c7e74d7af4625d3fcb734c427a7c6.jpg" alt="Кадр 4" />
+        </div>
+        <button class="gallery-btn" data-dir="next" aria-label="Вперёд">›</button>
+      </div>
+    </section>
+
+    <section id="facts" class="card">
+      <h2>Интересные факты</h2>
+      <ul class="list">
+        <li>Образ Радиатор-Спрингс вдохновлён духом старой трассы Route 66 в США.</li>
+        <li>Машины в фильме выражают эмоции фарами и «бровями» на лобовом стекле — это фирменный стиль Pixar.</li>
+        <li>Звуки моторов записывали с реальных гоночных автомобилей, чтобы передать характер каждого героя.</li>
+        <li>Фильм получил продолжения и множество короткометражек с Мэтром и друзьями.</li>
+      </ul>
+    </section>
+
+    <section id="trailer" class="card">
+      <h2>Трейлер</h2>
+      <div class="video-wrap">
+        <!-- Можно заменить на локальное видео или оставить YouTube -->
+        <iframe
+          src="https://www.youtube.com/embed/SbXIj2T-_uk"
+          title="Трейлер «Тачки»"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="contacts" class="card contact">
+      <h2>Контакты</h2>
+      <p>Это учебный сайт-визитка-фан-страница. Для связи по проекту:</p>
+      <form class="contact-form" onsubmit="return false;">
+        <label>
+          Имя
+          <input type="text" placeholder="Ваше имя" required />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="name@example.com" required />
+        </label>
+        <label class="full">
+          Сообщение
+          <textarea rows="4" placeholder="Ваше сообщение"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© Учебный проект, вдохновлённый «Тачками». Все права на оригинальный бренд и персонажей принадлежат их правообладателям.</p>
+      <a class="btn btn-ghost small" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
